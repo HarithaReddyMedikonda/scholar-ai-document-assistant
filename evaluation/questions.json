@@ -1,0 +1,23 @@
+{
+  "description": "Starter questions for a manually selected research paper. Fill expected_pages with the page numbers that contain each answer before running the evaluator.",
+  "questions": [
+    {
+      "id": "research-question",
+      "question": "What research question or objective does the paper address?",
+      "expected_evidence": "A sentence in the abstract or introduction stating the problem, question, or objective.",
+      "expected_pages": []
+    },
+    {
+      "id": "method",
+      "question": "What method, study design, or approach did the authors use?",
+      "expected_evidence": "The methods section's description of the study design or analytical approach.",
+      "expected_pages": []
+    },
+    {
+      "id": "main-finding",
+      "question": "What is one main finding reported by the paper?",
+      "expected_evidence": "A result or conclusion explicitly stated by the authors.",
+      "expected_pages": []
+    }
+  ]
+}
